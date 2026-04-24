@@ -18,7 +18,7 @@ const Incidents = () => {
             try {
                 setLoading(true);
                 await new Promise((resolve) => setTimeout(resolve, 1000));
-                const response = await fetch('src/assets/incidents.json');
+                const response = await fetch('src/incidents.json');
                 const data = await response.json();
                 console.log('Fetched incidents:', data);
                 setIncidents(data);

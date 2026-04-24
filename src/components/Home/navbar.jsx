@@ -7,7 +7,7 @@ const MonitorNavbar = () => {
     };
 
     return (
-        <nav className="navbar navbar-expand-lg" style={{ backgroundColor: 'rgb(245, 242, 242)'}}>
+        <nav className="navbar navbar-expand-lg" style={{ backgroundColor: 'rgb(245, 242, 242)' }}>
             <div className="container-fluid">
 
                 <NavLink
@@ -21,8 +21,8 @@ const MonitorNavbar = () => {
                     <i className="bi bi-house-door-fill"></i>
                 </NavLink>
 
-                <div className="collapse navbar-collapse" id="navbarNavDarkDropdown">
-                    <ul className="navbar-nav">
+                <div className="col">
+                    <ul className="navbar-nav  d-flex flex-row justify-content-start">
                         <li className="nav-item mx-2">
                             <NavLink
                                 to="/incidents"
